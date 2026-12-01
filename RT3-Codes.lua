@@ -1,4 +1,5 @@
 return {
-    "2spooky",
+    "winter2026",
+    "moneymoneymoney",
     "UltrawEats"
 }
