@@ -1,5 +1,11 @@
 return {
-    "winter2026",
     "moneymoneymoney",
-    "UltrawEats"
+    "UltrawEats",
+    "01",
+    "Fulmoon",
+    "Photon",
+    "Santy22",
+    "Seniac",
+    "Vitolinocode",
+    "Weirdblox"
 }
