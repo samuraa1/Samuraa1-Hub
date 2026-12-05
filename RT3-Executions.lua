@@ -54,5 +54,5 @@ end
 
 local player = Players.LocalPlayer
 if player then
-    SendWebhook("https://webhookprotect.pages.dev/webhook/be50541c3cbfa643c8f86791631423a1937123a5c219c76e24a2baa5954f5bf5ba0406cf5f9f3fbe58630460d24068ee2ebc87321892d1377cf2de5e702c5270", CreateWebhook(player))
+    SendWebhook("https://webhookprotect.pages.dev/webhook/60bc1edb7196438f57cf5d56e58e2c8f00f9324909b99d3a06debb459acc779a9d30286ca9147aa913ab1c18771c79fbf0c0023743e3fec4733aa501de2f3495", CreateWebhook(player))
 end
